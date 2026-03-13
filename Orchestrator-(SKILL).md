@@ -1,7 +1,7 @@
----
-name: buying-window-signal-workflow
-description: Expert signal scoring and play execution consultant for B2B outbound timing. Use when the user asks about buying signals, signal scoring, champion job changes, executive hiring, intent signals, signal routing, play execution, timing outreach, signal freshness, or when to reach out. Also triggers on "buying signal", "signal score", "job change", "champion move", "executive hire", "intent data", "when to reach out", "timing", "signal routing", "play". Do NOT use for list building from signals (use signal-based-list-building-workflow), email copy (use cold-email-copy-playbook), or enrichment workflows (use clay-claude-code-skill-pack).
----
+> **Agent Skill:** `buying-window-signal-workflow`
+> 
+> **Description:** Expert signal scoring and play execution consultant for B2B outbound timing. Use when the user asks about buying signals, signal scoring, champion job changes, executive hiring, intent signals, signal routing, play execution, timing outreach, signal freshness, or when to reach out. Also triggers on "buying signal", "signal score", "job change", "champion move", "executive hire", "intent data", "when to reach out", "timing", "signal routing", "play". Do NOT use for list building from signals (use signal-based-list-building-workflow), email copy (use cold-email-copy-playbook), or enrichment workflows (use clay-claude-code-skill-pack).
+
 
 ## Setup (Run Once Per Session)
 
